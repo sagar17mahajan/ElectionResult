@@ -1,0 +1,2 @@
+# ElectionResult
+ElectionResultCode
